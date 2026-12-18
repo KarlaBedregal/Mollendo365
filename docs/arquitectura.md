@@ -24,16 +24,33 @@ Todo corre en el navegador. Las vistas de visitante y negocio comparten datos de
 | Leaflet | No requiere clave | El mapa de fondo necesita internet |
 | Confirmación manual | Evita prometer cupos inexistentes | El negocio debe responder |
 
+## Módulos
+
+| Archivo | Responsabilidad |
+|---|---|
+| `src/types.ts` | Forma de todos los datos |
+| `src/lib/reglas.ts` | Estados, aforo, filtros, alternativas y presupuesto |
+| `src/lib/plan.ts` | Cambios del plan, solicitudes y enlace compartido |
+| `src/lib/fechas.ts` | Sábados, temporadas y formato de fechas y soles |
+| `src/lib/indicadores.ts` | Cálculos de la pantalla Datos |
+| `src/lib/almacen.ts` | Validar, guardar y sincronizar |
+| `src/components/` | Mapa, meses, ilustración, avisos y piezas compartidas |
+| `src/pages/` | Una pantalla por archivo |
+| `e2e/` | Recorridos en el navegador |
+
+Las pantallas nunca modifican datos directamente: llaman a `actualizar` con una función de `plan.ts`.
+
 ## Rutas
 
-| Ruta | Pantalla | Prioridad |
-|---|---|---|
-| `/` | Inicio | P0 |
-| `/explorar` | Mapa, lista y filtros | P0 |
-| `/itinerario` | Plan y presupuesto | P0 |
-| `/solicitudes` | Estado de las solicitudes | P0 |
-| `/negocio` | Panel del negocio | P0 |
-| `/destino` | Indicadores DTI | P1 |
+| Ruta | Pantalla |
+|---|---|
+| `/` | Inicio, selector de meses y planes sugeridos |
+| `/explorar` | Lista, mapa y filtros |
+| `/opcion/:id` | Detalle de un lugar o negocio |
+| `/plan` | Plan, presupuesto y solicitudes |
+| `/compartido/:codigo` | Plan recibido por enlace |
+| `/negocio` | Panel del negocio |
+| `/destino` | Indicadores y aporte DTI |
 
 ## Modelo de datos
 
@@ -50,6 +67,7 @@ erDiagram
 - **Opción:** lugar público o negocio que se puede agregar al plan.
 - **Itinerario:** grupo, fechas y opciones elegidas.
 - **Solicitud:** pedido de reserva a un negocio.
+- **Ajuste:** precio, aforo o pausa que un negocio cambió desde su panel.
 
 ## Estados de una solicitud
 
@@ -64,14 +82,28 @@ stateDiagram-v2
     cancelada --> [*]
 ```
 
+Si el grupo o la fecha cambian después de enviar, la solicitud queda desactualizada. Al reenviarla se cancela la anterior y se crea otra.
+
 ## Cálculo del presupuesto
 
 ```text
-precio por persona: monto × cantidad × personas
-precio por grupo:   monto × cantidad
+precio por persona: monto × personas
+precio por grupo:   monto
 ```
 
-`cantidad` representa noches en un hospedaje y unidades en los demás casos.
+El hospedaje cuenta una noche. Lo que no tiene precio se avisa y no se suma.
+
+## Temporadas
+
+Diciembre a marzo es verano. Abril a noviembre es modo Invierno. La temporada sale de la fecha del plan, no se guarda aparte.
+
+## Guardado y sincronización
+
+`almacen.ts` guarda un solo objeto `Estado` en `localStorage`. Al abrir se valida campo por campo y, si algo está dañado, empieza de cero. Cada cambio parte de lo último guardado y el evento `storage` avisa a las demás pestañas.
+
+## Plan compartido
+
+El enlace contiene el plan codificado, sin servidor. Al abrirlo se valida todo, porque cualquiera puede editar una dirección. Codificar no es cifrar: quien tenga el enlace puede ver el nombre del organizador y las opciones.
 
 ## Después del prototipo
 

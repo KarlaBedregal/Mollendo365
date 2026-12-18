@@ -11,16 +11,26 @@ Duración: 4 minutos. La demo ocupa aproximadamente 1 minuto y 30 segundos.
 | 3:20–3:45 | Sostenibilidad | Cómo genera ingresos | 2 y 3 |
 | 3:45–4:00 | Cierre | Qué apoyo necesita el equipo | 5 |
 
+## Preparación
+
+1. Abre el sitio y pulsa **Reiniciar demostración**, al pie de la página.
+2. Abre dos pestañas del mismo navegador: **Inicio** y **Negocios**.
+3. Ten el video de respaldo a la mano.
+
 ## Recorrido
 
 Cuatro amigos de Arequipa quieren ir a Mollendo un fin de semana de julio.
 
-1. Activan el **modo Invierno** y cambian las opciones.
-2. Agregan hospedaje, comida y una actividad.
-3. Ven el **total del grupo y por persona**.
-4. Envían las solicitudes.
-5. En otra pestaña, un negocio **confirma** y otro **rechaza**.
-6. Reemplazan la opción rechazada sin empezar de nuevo.
+| Paso | Acción | Frase |
+|---|---|---|
+| 1 | En Inicio, pulsa **Enero** y luego **Julio** | "Mollendo en verano ya se llena. Nosotros apuntamos a los otros meses." |
+| 2 | En "Puerto y valle", pulsa **Usar este plan** | "El grupo parte de un plan armado para invierno." |
+| 3 | Muestra el monto por persona y escribe quién organiza | "Todos saben cuánto gastarán." |
+| 4 | Pulsa **Enviar 3 solicitudes** | "No prometemos cupos: el negocio confirma." |
+| 5 | En la otra pestaña, entra como **Casa del Puerto** y rechaza | "El negocio responde en dos toques." |
+| 6 | Entra como **Picantería El Muelle** y confirma | |
+| 7 | Vuelve al plan y cambia el hospedaje por otro | "Cambia solo lo que falló, sin empezar de nuevo." |
+| 8 | En **Datos**, carga los datos de ejemplo | "Cada solicitud enseña qué busca el visitante. Estos datos son de ejemplo." |
 
 ## Preguntas probables
 

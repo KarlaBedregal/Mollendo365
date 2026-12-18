@@ -39,6 +39,7 @@ MOLLENDO 365 ayuda a grupos pequeños de Arequipa a organizar un fin de semana e
 **4. Solicitud de reserva**
 - Se envía indicando fecha y número de personas.
 - Queda como "Enviada, esperando respuesta".
+- Si cambia el grupo o la fecha, se pide reenviarla.
 - Si el grupo supera el aforo, se avisa antes de enviar.
 
 **5. Panel del negocio**
@@ -46,12 +47,12 @@ MOLLENDO 365 ayuda a grupos pequeños de Arequipa a organizar un fin de semana e
 - El cambio aparece en la vista del visitante.
 - Ante un rechazo, el visitante puede elegir otra opción sin perder el resto.
 
-### P1: si el P0 ya está estable
+### P1: complementos
 
 - Compartir el itinerario con un enlace.
 - Indicadores del destino: solicitudes, conversión, rechazos y demanda por categoría.
-- Filtro de accesibilidad.
-- Abrir un mensaje de WhatsApp ya escrito.
+- Filtro por ingreso sin gradas.
+- Enviar el plan por WhatsApp.
 
 ### Fuera del prototipo
 

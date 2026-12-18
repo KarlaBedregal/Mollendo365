@@ -1,40 +1,96 @@
-# Plan de construcción
+# Plan y avances
 
-Se trabaja en orden. Cada paso deja algo que se puede mostrar.
+Última actualización: 18 de diciembre de 2026.
 
-## Base
+## Avance por etapa
 
-- [x] Documentos del proyecto
-- [x] Modelo de datos y datos de ejemplo
-- [x] Reglas de negocio con pruebas
-- [x] Navegación entre pantallas
+| Etapa | Hecho | Estado |
+|---|---|---|
+| 1. Base del proyecto | 4 de 4 | Terminada |
+| 2. Prototipo | 9 de 9 | Terminada |
+| 3. Pruebas | 5 de 6 | Falta probar el equipo del pitch |
+| 4. Documentación | 6 de 7 | Faltan datos del equipo |
+| 5. Publicación | 1 de 4 | Pendiente |
+| 6. Evidencia y pitch | 1 de 5 | Pendiente |
+| 7. Piloto | 0 de 3 | Empieza en 2027 |
 
-## P0: flujo de la demo
+## 1. Base del proyecto
 
-- [ ] **1. Almacenamiento:** guardar itinerario y solicitudes, y sincronizar dos pestañas.
-- [ ] **2. Explorar:** lista con filtros por categoría y modo Invierno.
-- [ ] **3. Mapa:** marcadores conectados con la lista.
-- [ ] **4. Itinerario:** personas, días, opciones y presupuesto.
-- [ ] **5. Solicitudes:** aviso de aforo, envío y estados.
-- [ ] **6. Panel del negocio:** confirmar y rechazar.
-- [ ] **7. Reemplazo:** elegir otra opción después de un rechazo.
-- [ ] **8. Inicio:** mensaje principal y botón para empezar.
+- [x] Propuesta revisada y público definido
+- [x] Repositorio y estructura
+- [x] Modelo de datos
+- [x] Reglas de negocio
 
-## Antes del pitch
+## 2. Prototipo
 
-- [ ] Recorrer `docs/demo.md` completo dos veces.
-- [ ] Probar en un celular y en la computadora que se conectará al proyector.
-- [ ] Botón para reiniciar los datos de la demo.
-- [ ] Publicar y comprobar que el enlace sea público.
-- [ ] Guardar capturas o un video por si falla internet.
+- [x] Elegir mes y modo Invierno
+- [x] Explorar con lista, búsqueda y filtros
+- [x] Mapa con marcadores
+- [x] Planes sugeridos
+- [x] Plan de dos días con gasto por persona
+- [x] Solicitudes y panel del negocio
+- [x] Cambiar solo la parte rechazada
+- [x] Compartir por enlace
+- [x] Indicadores del destino
 
-## P1: solo si lo anterior funciona
+## 3. Pruebas
 
-- [ ] Compartir el itinerario por enlace.
-- [ ] Indicadores del destino.
-- [ ] Filtro de accesibilidad.
-- [ ] Mensaje de WhatsApp ya escrito.
+- [x] 20 pruebas de reglas
+- [x] Recorrido del pitch automatizado con Playwright
+- [x] Pantallas en computadora y celular
+- [x] Revisión automática de accesibilidad
+- [x] Mapa con internet en una laptop
+- [ ] Ensayo en la computadora y el proyector del pitch
 
-## Si el tiempo no alcanza
+El detalle está en [pruebas.md](pruebas.md).
 
-Recortar en este orden: mapa, inicio elaborado y reemplazo. **No recortar** modo Invierno, presupuesto, solicitud ni confirmación: son el centro de la propuesta.
+## 4. Documentación
+
+- [x] Presentación y estado
+- [x] Producto, diseño y arquitectura
+- [x] Guía de uso
+- [x] Pruebas
+- [x] Publicación
+- [x] Guion del pitch
+- [ ] Nombres y roles del equipo en el README
+
+## 5. Publicación
+
+- [x] Archivo de publicación preparado
+- [ ] Archivo guardado en `.github/workflows/`
+- [ ] GitHub Pages activado
+- [ ] Enlace abierto en otro celular y convertido en QR
+
+Los pasos están en [publicar.md](publicar.md).
+
+## 6. Evidencia y pitch
+
+- [x] Guion de 4 minutos
+- [ ] 5 visitantes entrevistados
+- [ ] 3 a 5 negocios entrevistados
+- [ ] Dos ensayos completos con reloj
+- [ ] Video de respaldo
+
+Es lo que más puede subir el puntaje: el problema y su evidencia valen 25%.
+
+## 7. Piloto, enero a mayo de 2027
+
+| Etapa | Meses | Trabajo | Resultado |
+|---|---|---|---|
+| Preparación | Enero y febrero | Entrevistas, negocios y permisos | 10 negocios comprometidos |
+| Desarrollo | Marzo | Base de datos, acceso para negocios y avisos | Versión que funciona entre dispositivos |
+| Prueba | Abril y mayo | Grupos reales fuera del verano | Comparación con las metas |
+
+- [ ] Preparación
+- [ ] Desarrollo
+- [ ] Prueba
+
+Las metas son propuestas del equipo y están en [producto.md](producto.md#metas-propuestas-para-el-piloto).
+
+## Ideas para después
+
+- Votación del grupo entre dos planes
+- Estadías de varias noches
+- Aviso al negocio por WhatsApp
+- Código de reserva para medir visitas concretadas
+- Grupos grandes y empresas

@@ -2,31 +2,29 @@
 
 ## Idea visual
 
-Puerto y mar, no "playa genérica". En verano manda la arena cálida; en el modo Invierno el fondo cambia a un gris neblina. Ese cambio debe notarse de inmediato en el proyector.
+Puerto y mar, no "playa genérica". El elemento principal son **los doce meses**: elegir uno cambia el cielo, el mar y lo que se ofrece. Así se entiende el "365" sin explicarlo.
+
+La ilustración del inicio es original: casas de colores, un castillo sobre la roca y neblina fuera del verano.
 
 ## Colores
 
 | Variable | Valor | Uso |
 |---|---|---|
-| `puerto` | `#134157` | Títulos, navegación y texto fuerte |
-| `mar` | `#1F7A78` | Acciones secundarias y enlaces |
-| `coral` | `#C2401C` | Acción principal, una por pantalla |
-| `arena` | `#F6F0E4` | Fondo normal |
-| `neblina` | `#DDE6EA` | Fondo del modo Invierno |
+| `tinta` | `#10263D` | Texto, pie de página y resumen del grupo |
+| `boya` | `#F5B90A` | Acción principal y mes elegido |
+| `mar` | `#1769AA` | Enlaces, lugares y gráficos |
+| `espuma` | `#F1F7FA` | Fondo |
+| `neblina` | `#CFDDE4` | Meses de invierno y líneas |
+| `si` / `no` / `espera` | Verde, rojo y ocre | Estado de las solicitudes |
 
-## Tipografía
+Cada categoría tiene su color y su ícono.
 
-Fuente del sistema, para que cargue sin internet. Títulos en peso 700 y texto base de 16 px.
+## Letras
 
-## Componentes
+- **Bricolage Grotesque:** títulos y montos.
+- **Instrument Sans:** todo lo demás.
 
-| Componente | Contenido |
-|---|---|
-| Tarjeta de opción | Nombre, categoría, precio, aforo y botón "Agregar" |
-| Etiqueta de ejemplo | "Ejemplo", siempre visible en datos ficticios |
-| Control de temporada | "Verano" e "Invierno", con texto además del color |
-| Resumen del grupo | Personas, total y monto por persona |
-| Estado de solicitud | Texto completo y color |
+Ambas vienen incluidas en el proyecto y cargan sin internet.
 
 ## Textos
 
@@ -34,9 +32,14 @@ Fuente del sistema, para que cargue sin internet. Títulos en peso 700 y texto b
 |---|---|
 | Solicitud enviada | Enviada, esperando respuesta |
 | Solicitud confirmada | Confirmada por el negocio |
-| Solicitud rechazada | Sin espacio. Elige otra opción |
-| Grupo supera el aforo | Este lugar recibe hasta {n} personas |
-| Itinerario vacío | Aún no agregas nada. Empieza por el mapa |
+| Solicitud rechazada | Sin espacio: motivo |
+| Cambió el grupo o la fecha | Cambiaste el grupo o la fecha. Vuelve a enviarla |
+| Grupo supera el aforo | Recibe hasta {n} personas |
+| Plan vacío | Aún no agregas nada |
 | Mapa sin conexión | El mapa no cargó. Usa la lista |
 
 Evitar: "disponibilidad en tiempo real", "reserva garantizada" y "la mejor plataforma".
+
+## Fotos
+
+El prototipo no usa fotos de internet para no tomar imágenes sin permiso. Si el equipo toma las suyas en Mollendo, pueden reemplazar las viñetas de color.
